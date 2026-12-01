@@ -24,3 +24,5 @@ If you've received an action on your site and meet the conditions for the approp
 ## Other reporting and support channels
 - Report spam: Report sites that are violating Google Search spam policies.
 - Google Search Central Community: Ask questions and troubleshoot with Product Experts and the Search team.
+## Send feedback on these resources
+If you have feedback on these resources, you can let us know by clicking the Send us feedback button. We review submissions in aggregate to so we can make Google Search Central resources better for everyone. Submitting feedback doesn't result in changes to how individual sites or URLs rank in Google Search.

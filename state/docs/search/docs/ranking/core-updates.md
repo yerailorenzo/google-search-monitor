@@ -1,5 +1,5 @@
 # Google Search's Core Updates
-<https://developers.google.com/search/docs/appearance/core-updates>
+<https://developers.google.com/search/docs/ranking/core-updates>
 
 # Google Search's core updates and your website
 Several times a year, Google makes significant, broad changes to our search algorithms and systems. We refer to these as core updates, and we give notice when they happen on our list of Google Search ranking updates.
@@ -27,3 +27,5 @@ If you're seeing a sustained, large drop in position for your site as a whole, r
 If you've made improvements, it may take time to see an effect in Search results: some changes can take effect in a few days, but it could take several months for our systems to learn and confirm that the site as a whole is now producing helpful, reliable, people-first content in the long term. If it's been a few months and you still haven't seen any effect, that could mean waiting until the next core update.
 However, you don't necessarily have to wait for a major core update to see the effect of your improvements. We're continually making updates to our search algorithms, including smaller core updates. These updates are not announced because they aren't widely noticeable, but they are another way that your content can see a rise in position (if you've made improvements).
 Keep in mind that there's no guarantee that changes you make to your website will result in noticeable impact in search results, and that positions in Google Search results aren't static or fixed in place. Google's search results are dynamic in nature because user expectations evolve and the open web itself is constantly changing with new and updated content. This constant change can cause both gains and drops in organic Search traffic.
+## Send feedback on these resources
+If you have feedback on these resources, you can let us know by clicking the Send us feedback button. We review submissions in aggregate to so we can make Google Search Central resources better for everyone. Submitting feedback doesn't result in changes to how individual sites or URLs rank in Google Search.

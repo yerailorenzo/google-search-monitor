@@ -1,5 +1,5 @@
 # A Guide to Google Search Ranking Systems
-<https://developers.google.com/search/docs/appearance/ranking-systems-guide>
+<https://developers.google.com/search/docs/ranking/ranking-systems-guide>
 
 # A guide to Google Search ranking systems
 Google uses automated ranking systems that look at many factors and signals about hundreds of billions of web pages and other content in our Search index to present the most relevant, useful results, all in a fraction of a second. This page is a guide to understanding some of our more notable ranking systems. It covers some systems that are part of our core ranking systems, which are the underlying technologies that produce search results in response to queries. It also covers some systems involved with specific ranking needs.
@@ -55,3 +55,5 @@ This was a major improvement to our overall ranking systems made in August 2013.
 This was a system designed to better ensure high-quality and original content was appearing in our search results. Announced in 2011 and given the nickname of the "Panda," it evolved and became part of our core ranking systems in 2015.
 ### Penguin system
 This was a system designed to combat link spam. Announced in 2012 and given the nickname of the "Penguin Update", it was integrated into our core ranking systems in 2016.
+## Send feedback on these resources
+If you have feedback on these resources, you can let us know by clicking the Send us feedback button. We review submissions in aggregate to so we can make Google Search Central resources better for everyone. Submitting feedback doesn't result in changes to how individual sites or URLs rank in Google Search.

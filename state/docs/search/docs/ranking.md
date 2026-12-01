@@ -31,4 +31,4 @@ forum
 ### Post in the Search Central Community
 Ask questions and get help from other site owners, publishers, and Google Product Experts.
 ### Send feedback on these resources
-If you have feedback on these resources on ranking, you can let us know by clicking the Send Feedback button on a given page. Your feedback helps make Google Search Central resources better.
+If you have feedback on these resources on ranking, you can let us know by clicking the Send Feedback button on a given page. We review submissions in aggregate to find gaps, unclear explanations, and common questions, so we can make Google Search Central resources better for everyone. Submitting feedback doesn't result in changes to how individual sites or URLs rank in Google Search.

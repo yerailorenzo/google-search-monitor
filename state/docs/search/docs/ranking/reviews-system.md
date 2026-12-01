@@ -1,5 +1,5 @@
 # Google Search's Reviews System
-<https://developers.google.com/search/docs/appearance/reviews-system>
+<https://developers.google.com/search/docs/ranking/reviews-system>
 
 # Google Search's reviews system and your website
 The reviews system aims to better reward high quality reviews, which is content that provides insightful analysis and original research and is written by experts or enthusiasts who know the topic well. This page explains more about how the reviews system works, and what you can do to assess and improve your content.
@@ -13,3 +13,5 @@ In the case of products, product structured data might help us better identify i
 ## What does this system mean for my site?
 To learn more about how to create content that's successful with the reviews system, see our help page on how to write high quality reviews.
 Content impacted by the reviews system may recover over time, if you've made improvements to your content. However, note that our automated assessment of review content is only one of many factors used in ranking content, so changes can happen at any time for various reasons.
+## Send feedback on these resources
+If you have feedback on these resources, you can let us know by clicking the Send us feedback button. We review submissions in aggregate to so we can make Google Search Central resources better for everyone. Submitting feedback doesn't result in changes to how individual sites or URLs rank in Google Search.

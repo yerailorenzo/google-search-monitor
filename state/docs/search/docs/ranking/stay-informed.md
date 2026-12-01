@@ -15,3 +15,5 @@ We also post about major updates on the Google Search Central Blog and on our do
 Wait until an update is marked complete on the Search Status Dashboard (plus at least a week of post-rollout data) before evaluating traffic changes in Search Console:
 - Debug drops in Search traffic to analyze performance changes.
 - Submit feedback about ranking changes.
+## Send feedback on these resources
+If you have feedback on these resources, you can let us know by clicking the Send us feedback button. We review submissions in aggregate to so we can make Google Search Central resources better for everyone. Submitting feedback doesn't result in changes to how individual sites or URLs rank in Google Search.
