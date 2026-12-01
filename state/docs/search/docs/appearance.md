@@ -7,11 +7,11 @@ The topics in this section describe how you can influence how your website appea
 - Business details
 - Byline dates
 - Favicons
+- Favorites
 - Featured snippets
 - Flexible Sampling general guidance
 - Google Discover
 - Images
-- Preferred sources
 - Regional differences in Search experience
 - Search profiles
 - Site names
