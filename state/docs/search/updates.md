@@ -6,6 +6,9 @@ This page details the latest major updates made to the Google Search Central doc
 To get the latest Search Central documentation updates delivered to you, add the URL of this page to your feed reader, or add the feed URL directly: https://developers.google.com/search/updates/search_docs_updates.rss.
 ## December 2026
 December 2
+### Consolidated the AI features documentation into the AI optimization guide
+What: Removed the AI features and your website page, which now redirects to the AI optimization guide. We also updated the AI optimization guide with a section about controlling how your content appears in generative AI features, links to our guidance on attribution and factuality in Search generative AI features, and information about identifying Search traffic in your own web analytics.
+Why: The AI features page was mostly outdated and duplicated the AI optimization guide.
 ### Expanded the aggregator and supplier units to include South Africa
 What: Updated the aggregator unit and supplier unit documentation to reflect that these features are now available to users in South Africa.
 Why: These features are now available in South Africa.
