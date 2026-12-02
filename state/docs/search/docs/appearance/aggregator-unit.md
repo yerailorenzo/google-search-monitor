@@ -2,17 +2,17 @@
 <https://developers.google.com/search/docs/appearance/aggregator-unit>
 
 # Aggregator unit in Google Search
-People in European Economic Area (EEA) countries who are searching for things like "hotels near me" may notice that the experience has changed. These experiences include the aggregator units and supplier units. This page explains how the aggregator unit works and how businesses that serve users in EEA can express interest in the aggregator unit.
+People in European Economic Area (EEA) countries and South Africa who are searching for things like "hotels near me" may notice that the experience has changed. These experiences include the aggregator units and supplier units. This page explains how the aggregator unit works and how businesses that serve users in EEA and South Africa can express interest in the aggregator unit.
 ## How the aggregator unit works
 The aggregator unit is a multi-provider feature designed for Vertical Search Services (VSSs), including Online Travel Agencies (OTAs), Comparison Shopping Services, metasearch engines, and directories. Aggregator units allow users to more easily see results from aggregators for queries related to hotels, flights, long-distance trains, products, local businesses, and things to do.
 In this unit, eligible aggregators populate their unit with results relevant to the user's query. The top-ranked provider's results are expanded by default. For example, if a user searched for "hotels in paris", they may see a list of top-ranked hotels with photos, prices, or star ratings from an eligible provider. User clicks within the unit lead to the web page provided by the aggregator.
 Users have the ability to select a different provider from a list of alternative aggregators, if available, expanding a unit populated with results from the new aggregator. Only one aggregator unit will show at a time.
 Note: To provide visibility to direct providers, Google Search shows another unit alongside the aggregator unit. Learn more about the supplier unit.
 ## Feature availability
-The aggregator unit is available to users in the EEA for queries related to hotels, flights, long distance trains or buses, products, local businesses, and things to do.
+The aggregator unit is available to users in the EEA for queries related to hotels, flights, long distance trains or buses, products, local businesses, and things to do. The aggregator unit is available to users in South Africa for queries related to hotels and flights.
 ## Eligibility criteria
 Businesses are eligible to appear in the aggregator unit when they are approved as a Vertical Search Service (VSS), they provide the necessary data, and they meet the established quality standards to participate:
-- Express interest: If your business serves users in EEA, and you would like to express interest in participating in the aggregator units, you can start by filling out the applicable form:
+- Express interest: If your business serves users in EEA or South Africa, and you would like to express interest in participating in the aggregator units, you can start by filling out the applicable form:
 - For ground transportation, flight, hotel, local business, and things to do queries, fill out the Google Search Aggregator Features form.
 - For product queries, there is no additional action required, as product businesses follow the existing CSS product page requirements.
 - Have relevant content: Given the aggregator unit will only appear in response to certain queries (for example, for hotels, flights, ground transportation, local businesses, and things to do), businesses must have the relevant content for the respective query to be eligible for the aggregator unit.

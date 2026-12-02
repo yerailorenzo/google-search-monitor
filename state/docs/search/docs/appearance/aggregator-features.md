@@ -12,11 +12,15 @@ A unit that provides visibility for ecosystem participants (aggregators) on the 
 Learn about the aggregator unit
 EEA
 Hotels, flights, ground transportation, local businesses, things to do, and products
+South Africa
+Hotels and flights
 Supplier unit
 A unit that provides visibility for ecosystem participants (direct suppliers) on the search results page.
 Learn about the supplier unit
 EEA
 Hotels, flights, ground transportation, local businesses, things to do, and products
+South Africa
+Hotels and flights
 Ecosystem carousel
 A carousel that may appear alongside answers that require data visualizations and interactivity with data (for example, stock charts, weather information, sports scores).
 Learn about the ecosystem carousel
@@ -32,7 +36,7 @@ A dedicated "Places sites" carousel and refinement chip that includes links to a
 Learn about the places sites features
 Türkiye
 Hotels and local businesses
-South Africa badge and refinement chip
+South African badge and refinement chip
 A badge and refinement chip are available for businesses based in South Africa for specific query types.
 Learn about the South Africa features
 South Africa

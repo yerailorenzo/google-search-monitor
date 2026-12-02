@@ -5,6 +5,10 @@
 This page details the latest major updates made to the Google Search Central documentation.
 To get the latest Search Central documentation updates delivered to you, add the URL of this page to your feed reader, or add the feed URL directly: https://developers.google.com/search/updates/search_docs_updates.rss.
 ## December 2026
+December 2
+### Expanded the aggregator and supplier units to include South Africa
+What: Updated the aggregator unit and supplier unit documentation to reflect that these features are now available to users in South Africa.
+Why: These features are now available in South Africa.
 December 1
 ### Added tips for using new generative AI reporting in Search Console
 What: Updated the AI optimization guide and the social and video platform content performance guide with tips for analyzing your data and information about new Search Console reporting, including clicks and CTR in the generative AI performance reports, AI query groups and impression share in the Insights report, generative AI reporting for platform properties, and property groups.
