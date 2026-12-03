@@ -5,6 +5,10 @@
 This page details the latest major updates made to the Google Search Central documentation.
 To get the latest Search Central documentation updates delivered to you, add the URL of this page to your feed reader, or add the feed URL directly: https://developers.google.com/search/updates/search_docs_updates.rss.
 ## December 2026
+December 3
+### Bringing the ecosystem carousel to AI Mode
+What: Updated the ecosystem carousel documentation to reflect that this feature can also appear in AI Mode.
+Why: The ecosystem carousel is now available in AI Mode.
 December 2
 ### Consolidated the AI features documentation into the AI optimization guide
 What: Removed the AI features and your website page, which now redirects to the AI optimization guide. We also updated the AI optimization guide with a section about controlling how your content appears in generative AI features, links to our guidance on attribution and factuality in Search generative AI features, and information about identifying Search traffic in your own web analytics.

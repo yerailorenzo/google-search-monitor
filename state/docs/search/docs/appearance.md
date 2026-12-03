@@ -3,7 +3,6 @@
 
 # Overview of Search appearance topics
 The topics in this section describe how you can influence how your website appears in Google Search.
-- AI features
 - Business details
 - Byline dates
 - Favicons
@@ -12,6 +11,7 @@ The topics in this section describe how you can influence how your website appea
 - Flexible Sampling general guidance
 - Google Discover
 - Images
+- Page experience
 - Regional differences in Search experience
 - Search profiles
 - Site names
@@ -33,6 +33,7 @@ Google uses structured data to understand the content on the page. You can help 
 ### Features that use structured data
 Here's a list of the features that use structured data:
 - Article
+- Book actions
 - Breadcrumb
 - Carousel
 - Course list
@@ -47,14 +48,13 @@ Here's a list of the features that use structured data:
 - Math solver
 - Movie carousel
 - Organization
-- Practice problem
 - Product:
 - Product snippet
 - Merchant listing
 - Variants
+- Loyalty program
 - Merchant return policy
 - Merchant shipping policy
-- Loyalty program
 - Profile page
 - Q&A
 - Recipe
@@ -67,4 +67,4 @@ Here's a list of the features that use structured data:
 ## Early Adopters Program
 To ensure the best experience for users, Google pilots some features with a limited number of organizations. Here are the features that are in the Early Adopters Program:
 - Package tracking
-- Structured data carousels (beta)
+- UGC Fresh Data Program

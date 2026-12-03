@@ -74,17 +74,17 @@ Google doesn't follow logical redirects in robots.txt files (frames, JavaScript,
 4xx (client errors)
 Google's crawlers treat all 4xx errors, except 429, as if a valid robots.txt file didn't exist. This means that Google assumes that there are no crawl restrictions.
 Don't use 401 and 403 status codes for limiting the crawl rate. The 4xx status codes, except 429, have no effect on crawl rate. Learn how to limit your crawl rate.
-5xx (server errors)
-If Google finds a robots.txt file but can't fetch it, Google follows this behavior:
+5xx (server errors) and 429 (too many requests)
+If Google receives a 5xx or 429 status code when fetching a robots.txt file, Google follows this behavior:
 - For the first 12 hours, Google stops crawling the site but keeps trying to fetch the robots.txt file.
-- If Google can't fetch a new version, for the next 30 days Google will use the last good version, while still trying to fetch a new version. A 503 (service unavailable) error results in fairly frequent retrying. If there's no cached version available, Google assumes there's no crawl restrictions.
-- If the errors are still not fixed after 30 days:
+- If Google can't fetch a new version, for up to 30 days Google uses the last good version, while still trying to fetch a new version. If there's no cached version available, Google stops crawling the site.
+- If the errors persist for an extended period (about 30 days):
 - If the site is generally available to Google, Google will behave as if there is no robots.txt file (but still keep checking for a new version).
 - If the site has general availability problems, Google will stop crawling the site, while still periodically requesting a robots.txt file.
 Other errors
-A robots.txt file which cannot be fetched due to DNS or networking issues, such as timeouts, invalid responses, reset or interrupted connections, and HTTP chunking errors, is treated as a server error.
+If a robots.txt file can't be fetched due to DNS or networking issues (such as timeouts, reset connections, or interrupted connections), Google generally stops crawling the site until the issue is resolved. Unlike 5xx and 429 errors, Google's crawlers generally don't fall back to a cached copy of the robots.txt file.
 ## Caching
-Google generally caches the contents of robots.txt file for up to 24 hours, but may cache it longer in situations where refreshing the cached version isn't possible (for example, due to timeouts or 5xx errors). The cached response may be shared by different crawlers. Google may increase or decrease the cache lifetime based on max-age Cache-Control HTTP headers.
+Google generally caches the contents of a robots.txt file for up to 24 hours, but may cache it longer in situations where refreshing the cached version isn't possible (for example, due to 5xx or 429 errors). The cached response may be shared by different crawlers. Google may increase or decrease the cache lifetime based on max-age Cache-Control HTTP headers.
 ## File format
 The robots.txt file must be a UTF-8 encoded plain text file and the lines must be separated by CR, CR/LF, or LF.
 Google ignores invalid lines in robots.txt files, including the Unicode Byte Order Mark (BOM) at the beginning of the robots.txt file, and use only valid lines. For example, if the content downloaded is HTML instead of robots.txt rules, Google will try to parse the content and extract rules, and ignore everything else.

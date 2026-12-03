@@ -6,6 +6,7 @@ To provide additional, relevant sources of information, the ecosystem carousel m
 After clicking a tile in the carousel, the searcher is taken directly to that website. The order of websites in the carousel is determined by Search ranking algorithms based on non-discriminatory ranking principles designed to ensure users see the most relevant results for their location and language. To be eligible to appear in the carousel, check to see if you meet the requirements, and if you do, express interest in the feature.
 ## Feature availability
 This feature is available in European Economic Area (EEA) countries for queries related to weather, sports, finance, and translate on both desktop and mobile devices.
+The ecosystem carousel can also appear in AI Mode for users in the EEA where AI Mode is available. To make your site eligible for display in an ecosystem carousel in AI Mode, you must make sure your site is included in Search generative AI features in Search Console.
 ## Requirements
 To be eligible to appear in the ecosystem carousel, your website must meet the following requirements:
 - Your website must serve users in the EEA.

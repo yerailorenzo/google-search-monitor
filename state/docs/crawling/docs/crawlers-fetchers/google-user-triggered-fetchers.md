@@ -61,6 +61,11 @@ User-Agent in HTTP requests
     Mozilla/5.0 (Windows NT 5.1; rv:11.0) Gecko Firefox/11.0 (via ggpht.com GoogleImageProxy)
 Associated products
 Google Image Proxy fetches external images embedded in emails and documents when a user opens them (for example, images in emails on Gmail to protect users from image-based security and privacy risks).
+## Google Lens
+User-Agent in HTTP requests
+    Google-Lens
+Associated products
+The Google-Lens fetcher requests URLs that users provide when searching with Google Lens and Google Search (for example, submitting an image URL as input).
 ## Google Messages
 User-Agent in HTTP requests
     GoogleMessages

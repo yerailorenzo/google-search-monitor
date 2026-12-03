@@ -4,7 +4,8 @@
 # Submit feedback about ranking changes in Google Search
 Website owners, publishers, and creators can submit feedback about ranking updates in Google Search or request dispute resolution through the channels on this page.
 ## Submit feedback on a ranking update
-When Google rolls out a significant ranking change or actionable policy update on the Search Status Dashboard, verified site owners can submit feedback directly in Google Search Console by clicking the Submit Feedback button. In the feedback box, include the specific actionable policy change or significant ranking change, in hashtag format (for example, if it was a November core update 2026, include #NovemberCoreUpdate2026 in the submission).
+When Google rolls out a significant ranking change or actionable policy update on the Search Status Dashboard, verified site owners can submit feedback directly in Google Search Console by clicking the Submit Feedback button. In the feedback box, include the hashtag for the specific significant ranking change or actionable policy update that you're giving feedback on (for example, #NovemberCoreUpdate2026).
+To find the hashtag for a specific update, go to the Search Status Dashboard announcement and locate the final entry of a ranking change that confirms the rollout is complete, and copy the hashtag from the entry.
 It's helpful to be as detailed as possible in your feedback. We recommend including the following details:
 - Performance report snapshot: A snapshot of the performance report
 - Search queries and locale: Exact query terms, country, and language where the issue appears
