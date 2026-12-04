@@ -159,8 +159,8 @@ Googlebot News
 googlebot-news follows group 1, because group 1 is the most specific group.
 Googlebot (web)
 googlebot follows group 3.
-Googlebot Storebot
-Storebot-Google follows group 2, because there is no specific Storebot-Google group.
+GoogleOther
+GoogleOther follows group 2, because there is no specific GoogleOther group.
 Googlebot News (when crawling images)
 When crawling images, googlebot-news follows group 1. googlebot-news doesn't crawl the images for Google Images, so it only follows group 1.
 Otherbot (web)
