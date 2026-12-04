@@ -5,6 +5,10 @@
 This page details the latest major updates made to Google's crawling documentation.
 To get the latest crawling documentation updates delivered to you, add the URL of this page to your feed reader, or add the feed URL directly: https://developers.google.com/crawling/docs/changelog/crawling_docs_updates.rss.
 ## December 2026
+December 4
+### Moved Storebot-Google to the special-case crawlers documentation
+What: Moved Google StoreBot (Storebot-Google) from the common crawlers list to the special-case crawlers list. If you verify Storebot-Google requests by IP address or reverse DNS, match them against special-crawlers.json and rate-limited-proxy-***-***-***-***.google.com.
+Why: Storebot-Google crawls merchant sites (including shopping carts and checkout flows) under Google Merchant Center agreements, where it may ignore robots.txt rules and operates from the special-case crawler IP ranges rather than the common crawler ranges. It was mistakenly listed on the common crawlers page; moving it corrects our documentation to match how the crawler operates in production.
 December 2
 ### Corrected error handling details in Google's interpretation of the robots.txt specification
 What: Updated the Handling of errors and HTTP status codes section of Google's interpretation of the robots.txt specification. The update adds 429 alongside 5xx errors, corrects how uncached 5xx errors are handled, removes the note about 503 retry frequency, generalizes the period of time where a robots.txt is unreachable, and clarifies DNS and network error handling.
