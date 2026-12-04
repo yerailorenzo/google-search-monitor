@@ -1,5 +1,5 @@
 # Regional differences in Search experience
-<https://developers.google.com/search/docs/appearance/aggregator-features>
+<https://developers.google.com/search/docs/appearance/overview-regional-differences>
 
 # Regional differences in Search experience
 Google is evolving the search results page for certain types of queries to provide new opportunities for Vertical Search Services (VSS), Comparison Shopping Services (CSS), direct suppliers, and content providers.
@@ -7,16 +7,16 @@ To find the features relevant to your website, select where your company is base
 Feature
 Region
 Queries
-Aggregator unit
-A unit that provides visibility for ecosystem participants (aggregators) on the search results page.
-Learn about the aggregator unit
+Aggregator feature
+A feature that provides visibility for ecosystem participants (aggregators) on the search results page.
+Learn about the aggregator feature
 EEA
 Hotels, flights, ground transportation, local businesses, things to do, and products
 South Africa
 Hotels and flights
-Supplier unit
-A unit that provides visibility for ecosystem participants (direct suppliers) on the search results page.
-Learn about the supplier unit
+Supplier feature
+A feature that provides visibility for ecosystem participants (direct suppliers) on the search results page.
+Learn about the supplier feature
 EEA
 Hotels, flights, ground transportation, local businesses, things to do, and products
 South Africa

@@ -5,6 +5,10 @@
 This page details the latest major updates made to the Google Search Central documentation.
 To get the latest Search Central documentation updates delivered to you, add the URL of this page to your feed reader, or add the feed URL directly: https://developers.google.com/search/updates/search_docs_updates.rss.
 ## December 2026
+December 4
+### Bringing the aggregator and supplier features to AI Mode and AI Overviews
+What: Updated the aggregator feature and supplier feature documentation to reflect that these features can also appear in AI Mode and AI Overviews.
+Why: The aggregator and supplier features are now available in AI Mode and AI Overviews.
 December 3
 ### Bringing the ecosystem carousel to AI Mode
 What: Updated the ecosystem carousel documentation to reflect that this feature can also appear in AI Mode.
