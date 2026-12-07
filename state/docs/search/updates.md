@@ -5,6 +5,10 @@
 This page details the latest major updates made to the Google Search Central documentation.
 To get the latest Search Central documentation updates delivered to you, add the URL of this page to your feed reader, or add the feed URL directly: https://developers.google.com/search/updates/search_docs_updates.rss.
 ## December 2026
+December 7
+### Ported still-relevant guidance from 2006 blog posts
+What: Ported still-relevant guidance from our 2006 blog posts to our documentation, including how redirects to robots.txt-blocked URLs are reported in crawling error troubleshooting, W3C Datetime time zone requirements for <lastmod> and avoiding curly quotes in manual XML sitemaps, and accented-character matching in multilingual site guidance.
+Why: To preserve still-accurate guidance from early Search Central blog posts in our documentation.
 December 4
 ### Added button label options and a new button attribute to the favorites documentation
 What: Added a section to the favorites documentation about customizing the "Add to favorites" button label with the data-label attribute (default, source, or creator), and updated the JavaScript button examples to use the new google-favorites-btn attribute.
