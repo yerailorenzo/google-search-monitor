@@ -18,6 +18,8 @@ Google supports several different methods for labeling language or region varian
 ### Make sure the page language is obvious
 Google uses the visible content of your page to determine its language. We don't use any code-level language information such as lang attributes, or the URL. You can help Google determine the language correctly by using a single language for content and navigation on each page, and by avoiding side-by-side translations.
 Translating only the boilerplate text of your pages while keeping the bulk of your content in a single language (as often happens on pages featuring user-generated content) can create a bad user experience if the same content appears multiple times in search results with various boilerplate languages.
+### Accented characters and searcher language
+When a query contains words that can be spelled with or without accented characters (for example, Mexico and México), Google Search considers pages using either form, applying language-specific rules based on the searcher's language settings.
 ### Let the user switch the page language
 If you have multiple versions of a page:
 - Avoid automatically redirecting users from one language version of a site to a different language version of a site. For example, don't redirect based on what you think the user's language may be. These redirections could prevent users (and search engines) from viewing all the versions of your site.

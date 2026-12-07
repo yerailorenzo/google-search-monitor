@@ -27,7 +27,7 @@ Remember that for most sites, new pages will take several days minimum to be not
 Treating:
 If you are adding pages to your site and they are not being crawled in a reasonable amount of time, either Google doesn't know about them, the content is blocked, your site has reached its maximum serving capacity, or you are out of crawl budget.
 - Tell Google about your new pages: update your sitemaps to reflect new URLs.
-- Examine your robots.txt rules to confirm that you're not accidentally blocking pages.
+- Examine your robots.txt rules to confirm that you're not accidentally blocking pages. Also check whether an allowed URL redirects to a URL blocked by robots.txt (for example, on another domain that has its own robots.txt file, or to a blocked login or registration page triggered after a certain number of page views). Google's crawlers check robots.txt at every redirect hop, so if a destination URL is blocked, the original URL is also considered blocked, and reported as such in Search Console.
 - Review your crawling priorities (a.k.a. use your crawl budget wisely). Manage your inventory and improve your site's crawling efficiency.
 - Check that you're not running out of serving capacity. Googlebot will scale back its crawling if it detects that your servers are having trouble responding to crawl requests.
 Note that pages might not be shown in search results, even if crawled, if there isn't sufficient value or user demand for the content.

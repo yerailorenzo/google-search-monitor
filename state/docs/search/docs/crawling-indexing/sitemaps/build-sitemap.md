@@ -50,7 +50,7 @@ You can find more complex examples and full documentation at sitemaps.org.
 ### Additional notes about XML sitemaps
 - As with all XML files, all tag values must be entity escaped.
 - Google ignores <priority> and <changefreq> values.
-- Google uses the <lastmod> value if it's consistently and verifiably (for example by comparing to the last modification of the page) accurate.
+- Google uses the <lastmod> value if it's consistently and verifiably (for example by comparing to the last modification of the page) accurate. The value must use W3C Datetime format, as specified by the Sitemaps protocol. You can omit the time portion (for example, 2026-02-21, which defaults to midnight UTC), but if you include a time, you must also specify a time zone offset (for example, 2026-02-21T18:00:15+00:00) or the date is treated as invalid.
 The <lastmod> value should reflect the date and time of the last significant update to the page. For example, an update to the main content, the structured data, or links on the page is generally considered significant, however an update to the copyright date is not.
 ## RSS, mRSS, and Atom 1.0
 If your CMS generates an RSS or Atom feed, you can submit the feed's URL as a sitemap. Most CMSes create a feed for you, however keep in mind that this feed only provides information on recent URLs.
@@ -74,7 +74,7 @@ Once you've decided which URLs to include in the sitemap, pick one of the follow
 ### Let your CMS generate a sitemap for you
 If you're using a CMS such as WordPress, Wix, or Blogger, it's likely that your CMS has already made a sitemap available to search engines. Try searching for information about how your CMS generates sitemaps, or how to create a sitemap if your CMS doesn't generate a sitemap automatically. For example, in case of Wix, search for "wix sitemap", or in case of Blogger, search for "Blogger RSS".
 ### Manually create a sitemap
-For sitemaps with less than a few dozen URLs, you may be able to manually create a sitemap. For this, open a text editor such as Windows Notepad or Nano (Linux, MacOS), and follow a syntax described in the Sitemap Formats section. You can name the file anything you like as long as the characters are allowed in a URL.
+For sitemaps with less than a few dozen URLs, you may be able to manually create a sitemap. For this, open a text editor such as Windows Notepad or Nano (Linux, MacOS), and follow a syntax described in the Sitemap Formats section. You can name the file anything you like as long as the characters are allowed in a URL. Avoid word processors that can convert straight quotes (' or ") into curly quotes and cause XML parsing errors; alternatively, check your word processor's documentation for turning off curly quotes.
 You can manually create larger sitemaps, but it's a tedious process and hard to maintain long term.
 ### Automatically generate a sitemap with tools
 For sitemaps with more than a few dozen URLs, you will need to generate the sitemap. There are various tools that can generate a sitemap. However, the best way is to have your website software generate it for you. For example, you can extract your site's URLs from your website's database and then export the URLs to either the screen or actual file on your web server. Talk to your developers or server manager about this solution. If you need inspiration for the code, check out our old, unmaintained collection of third-party sitemap generators.

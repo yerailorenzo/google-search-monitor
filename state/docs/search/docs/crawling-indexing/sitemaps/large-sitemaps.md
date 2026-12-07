@@ -35,7 +35,7 @@ The location (URL) of the sitemap. It's a child of the sitemap tag. A sitemap in
 Additionally, the following optional tags may help Google schedule your sitemaps for crawling:
 Optional tags
 lastmod
-Identifies the time that the corresponding sitemap file was modified. It can be a child of a sitemap tag. The value for the lastmod tag must be in W3C Datetime format.
+Identifies the time that the corresponding sitemap file was modified. It can be a child of a sitemap tag. The value for the lastmod tag must be in W3C Datetime format. You can omit the time portion, but if you include a time, you must also specify a time zone offset (for example, 2026-02-21T18:00:15+00:00).
 ## Troubleshooting sitemaps
 If you're having trouble with your sitemap, you can investigate the errors with Google Search Console. See Search Console's sitemaps troubleshooting guide for help.
 ## Additional resources
