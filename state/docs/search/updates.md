@@ -5,6 +5,10 @@
 This page details the latest major updates made to the Google Search Central documentation.
 To get the latest Search Central documentation updates delivered to you, add the URL of this page to your feed reader, or add the feed URL directly: https://developers.google.com/search/updates/search_docs_updates.rss.
 ## December 2026
+December 9
+### Updated guidance on allowing Googlebot to fetch explicit video files
+What: Updated the allow Google to fetch your video content files section of our documentation for sites with explicit content to clarify that sites hosting a significant amount of explicit video content without crawlable video files may experience demotion across all explicit pages (including non-video pages) in both web and video search results.
+Why: To accurately reflect that failing to allow Googlebot to fetch explicit video files can affect ranking across Google Search, not only in Video mode, so site owners hosting explicit videos know to make their video files crawlable.
 December 7
 ### Ported still-relevant guidance from 2006 blog posts
 What: Ported still-relevant guidance from our 2006 blog posts to our documentation, including how redirects to robots.txt-blocked URLs are reported in crawling error troubleshooting, W3C Datetime time zone requirements for <lastmod> and avoiding curly quotes in manual XML sitemaps, and accented-character matching in multilingual site guidance.
