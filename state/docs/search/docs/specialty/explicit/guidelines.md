@@ -37,7 +37,10 @@ To prevent the distribution of child sexual abuse material, we recommend that pl
 Learn more about our content safety tools and Google's commitment to fighting child sexual abuse and exploitation.
 ### Allow Google to fetch your video content files
 Allowing Googlebot to fetch your video files enables Google to understand the video content and reduces the chance of exposing users to violative explicit content, such as CSAM and non-consensual explicit content.
-If you don't allow Google to fetch your video content files, Google can't run automated protections against egregious violations such as CSAM. Content that can't be fetched may pose a risk to our users, so Google may demote or filter such pages where the embedded video content is unavailable and our automated systems determine that the page may contain explicit content. Not allowing Googlebot to fetch your video files may significantly affect the ranking of your explicit pages on Google Search, and especially in Video mode.
+If you don't allow Google to fetch your video content files, Google can't run automated protections against egregious violations such as CSAM. Content that can't be fetched may pose a risk to our users. When our automated systems determine that a page or site contains explicit content and the video files are unavailable to Googlebot, one or both of the following may happen:
+- Google may demote or filter individual pages whose embedded video content can't be fetched.
+- If your site hosts a significant amount of explicit video content and a substantial portion of those video files can't be fetched, Google may demote all explicit pages on your site—including non-video pages such as home pages, category pages, and galleries—because users visiting those pages can navigate to the site's videos.
+Not allowing Googlebot to fetch your video files may significantly affect the ranking of your explicit pages across Google Search, in both web and video results.
 If you're concerned about exposing your video file too broadly, you can also verify if Googlebot requests to your server really are from Google.
 ### Allow Googlebot to crawl without age gate
 If you have content behind an age gate or other access restriction, be sure to allow Googlebot to crawl your content without triggering the age gate. You can do this by verifying Googlebot requests and serving the content without age gate.
@@ -47,7 +50,7 @@ If your site contains significant amounts of explicit content and non-explicit c
 If you don't group pages separately, our systems might determine that your entire site seems explicit in nature and filter the entire site when the SafeSearch filter is on, even if some pages might not be explicit.
 It's not necessary to use the word "explicit" in the domain. It only matters that the pages are grouped together on another domain or subdomain that's separate from your non-explicit pages.
 ### Mark specific pages as explicit with metadata
-Google has algorithms to automatically detect explicit pages, including text, images, and videos. While not necessary, adding metadata can be be a practical way for you to tag a few explicit pages on your site or if you want to be sure that a particular page is filtered for SafeSearch users:
+Google has algorithms to automatically detect explicit pages, including text, images, and videos. While not necessary, adding metadata can be a practical way for you to tag a few explicit pages on your site or if you want to be sure that a particular page is filtered for SafeSearch users:
 - Add metadata to pages with explicit content.
 - Use the <video:family_friendly> tag in your video sitemap.
 #### Add metadata to pages with sexually explicit content
