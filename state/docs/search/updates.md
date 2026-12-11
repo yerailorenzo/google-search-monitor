@@ -5,6 +5,10 @@
 This page details the latest major updates made to the Google Search Central documentation.
 To get the latest Search Central documentation updates delivered to you, add the URL of this page to your feed reader, or add the feed URL directly: https://developers.google.com/search/updates/search_docs_updates.rss.
 ## December 2026
+December 11
+### Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms
+What: Updated the UGC Fresh Data Program documentation to clarify that dedicated public creator profile pages are optional for forum and Q&A platforms (while unique creator attribution remains required), add peer-to-peer Q&A discussions under content focus, and include QAPage with upvoteCount and answerCount under structured data examples.
+Why: To ensure forum and Q&A platforms without public creator profile pages know they are eligible to apply and understand the supported structured data markup.
 December 9
 ### Updated guidance on allowing Googlebot to fetch explicit video files
 What: Updated the allow Google to fetch your video content files section of our documentation for sites with explicit content to clarify that sites hosting a significant amount of explicit video content without crawlable video files may experience demotion across all explicit pages (including non-video pages) in both web and video search results.
