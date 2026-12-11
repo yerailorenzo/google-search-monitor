@@ -2,7 +2,7 @@ name: Monitor rápido (Status Dashboard, blog, novedades)
 
 on:
   schedule:
-    - cron: "3,13,23,33,43,53 * * * *"   # cada 10 min, fuera de los minutos en punto
+    - cron: "17 * * * *"   # respaldo cada hora; el disparo real lo hace cron-job.org cada 10 min
   workflow_dispatch:
 
 permissions:

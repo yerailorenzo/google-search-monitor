@@ -2,7 +2,7 @@ name: Monitor de documentación (rastreo completo)
 
 on:
   schedule:
-    - cron: "8,38 * * * *"   # cada 30 min
+    - cron: "47 */3 * * *"   # respaldo cada 3 h; el disparo real lo hace cron-job.org cada 30 min
   workflow_dispatch:
 
 permissions:

@@ -11,7 +11,13 @@ Avisa al móvil y al ordenador, en cuanto ocurre, de:
 | Toda la documentación de `/search/docs` y `/crawling/docs` (~200 páginas) | 30 min | **Cualquier** cambio de texto, aunque Google no lo anuncie, con el diff exacto. También páginas nuevas, eliminadas o redirigidas |
 | PDF de las Quality Rater Guidelines | 30 min | Versión nueva |
 
-Funciona con GitHub Actions en este repositorio público (minutos gratis e ilimitados). La carpeta
+Funciona con GitHub Actions en este repositorio público (minutos gratis e ilimitados).
+
+**Disparo:** el cron de GitHub es poco fiable (en la práctica se ejecutaba solo 5–7 veces al día),
+así que los workflows los lanza **cron-job.org** llamando a la API `workflow_dispatch` con un token
+*fine-grained* limitado a este repositorio (permiso *Actions: read and write*): `fast.yml` cada
+10 min y `docs.yml` cada 30 min. El cron propio de GitHub queda como respaldo (cada hora y cada
+3 h). Si el token caduca, renuévalo y actualiza la cabecera `Authorization` en cron-job.org. La carpeta
 `state/` guarda la última versión de todo, así que el historial de git es también un archivo de
 cada cambio: cada aviso de documentación enlaza al historial de esa página.
 
